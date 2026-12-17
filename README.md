@@ -8,6 +8,8 @@
 
 **Website:** [toffeeos.com](https://toffeeos.com) · **Case study:** [amarabdurrehman.me](https://amarabdurrehman.me)
 
+[![toffeeos.com: the till that keeps selling when the internet stops](docs/toffeeos-site.jpg)](https://toffeeos.com)
+
 ---
 
 ## What it does
