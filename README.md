@@ -2,7 +2,7 @@
 
 **Restaurant software that cafés run their day on:** point of sale, kitchen display, tables, menu, stock, recipes and delivery, in one multi-tenant app. Built and run by [Krimsols](https://amarabdurrehman.me).
 
-**Live at cafés · ~5,000 real orders · 333 Playwright end-to-end tests + 228 Vitest unit tests before every release**
+**Used at two cafés · 5,000+ real orders · 333 Playwright end-to-end tests + 228 Vitest unit tests before every release**
 
 > The source code is private because ToffeeOS is a commercial product with live customers. This page explains what it does and how it's built. I'm happy to walk through the code in an interview.
 
